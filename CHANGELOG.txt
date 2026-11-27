@@ -4,6 +4,14 @@ This text is partially Markdown, hence sometimes strange formatting.
 
 ===============================================================================
 
+# Version 1.4.2.beta
+
+* Fixed detection of Navigraph update which resulted in all airports marked as add-on. Navigraph
+  update is now detected if a folder starting with `navigraph-navdata` was found.
+* Now using Qt 6.12.0 to build for Windows and Linux.
+
+===============================================================================
+
 # Version 1.4.1.beta
 
 * The country field is now set for all airports based on third-party data (the timezone database)
