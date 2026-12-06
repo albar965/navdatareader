@@ -43,7 +43,7 @@
 # =============================================================================
 
 # Define program version here VERSION_NUMBER_TODO
-VERSION_NUMBER=1.4.2.beta
+VERSION_NUMBER=1.4.3
 
 QT += sql core
 QT -= gui
