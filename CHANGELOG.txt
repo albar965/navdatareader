@@ -4,6 +4,13 @@ This text is partially Markdown, hence sometimes strange formatting.
 
 ===============================================================================
 
+# Version 1.4.3
+
+* Updated changelog
+* Adapted build to Qt 6.12.1.
+
+===============================================================================
+
 # Version 1.4.2.beta
 
 * Fixed detection of Navigraph update which resulted in all airports marked as add-on. Navigraph
